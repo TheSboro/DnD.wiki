@@ -1,5 +1,6 @@
 
 ***
-                                                          Campagna DnD Titolo Provvisorio
+Campagna DnD Titolo Provvisorio
 
 ***
+https://github.com/TheSboro/DnD/wiki/_new
